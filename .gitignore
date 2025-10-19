@@ -1,0 +1,16 @@
+*.pyc
+__pycache__/
+.venv/
+venv/
+.env
+/.env
+/env/
+/.idea/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db

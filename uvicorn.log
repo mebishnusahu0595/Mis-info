@@ -1,0 +1,19 @@
+nohup: ignoring input
+INFO:     Will watch for changes in these directories: ['/home/bishnups/Downloads/myth/default_25_10_14_20_02_02']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [48004] using WatchFiles
+INFO:     Started server process [48009]
+INFO:     Waiting for application startup.
+2025-10-19 10:31:19 | INFO | Starting Misinformation Detector Backend
+2025-10-19 10:31:19 | INFO | Database connection successful
+/etc/timezone is deprecated in some distros, and no longer reliable. tzlocal is ignoring it, and you can likely delete it.
+2025-10-19 10:31:19 | INFO | Scheduler started
+2025-10-19 10:31:19 | INFO | Initial admin ensured
+INFO:     Application startup complete.
+INFO:     127.0.0.1:60048 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2025-10-19 10:32:09 | INFO | Shutting down Misinformation Detector Backend
+INFO:     Application shutdown complete.
+INFO:     Finished server process [48009]
+INFO:     Stopping reloader process [48004]

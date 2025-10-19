@@ -1,0 +1,7 @@
+torch>=2.1.0
+transformers>=4.40.0
+sentence-transformers>=2.2.2
+sentencepiece>=0.1.99
+tokenizers>=0.13.3
+scipy>=1.10.0
+faiss-cpu; platform_system != 'Darwin'

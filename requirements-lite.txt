@@ -1,0 +1,39 @@
+fastapi==0.95.2
+uvicorn[standard]==0.23.1
+SQLAlchemy==2.0.19
+alembic==1.11.1
+psycopg2-binary==2.9.6
+pydantic==1.10.9
+python-dotenv==1.0.0
+passlib[bcrypt]==1.7.4
+PyJWT==2.8.0
+apscheduler==3.11.0
+slowapi==0.1.4
+loguru==0.7.0
+requests==2.31.0
+feedparser==6.0.10
+twilio==8.13.0
+openai==0.27.8
+groq==0.4.1
+
+# Note: heavy ML deps (transformers, sentence-transformers, torch, tokenizers,
+# sentencepiece) are intentionally omitted to avoid long builds. Install them
+# later only if you need ML features and have appropriate toolchain.fastapi==0.95.2
+uvicorn[standard]==0.23.1
+SQLAlchemy==2.0.19
+alembic==1.11.1
+psycopg2-binary==2.9.6
+pydantic==1.10.9
+python-dotenv==1.0.0
+passlib[bcrypt]==1.7.4
+PyJWT==2.8.0
+scikit-learn==1.3.2
+apscheduler==3.11.0
+slowapi==0.1.4
+loguru==0.7.0
+requests==2.31.0
+feedparser==6.0.10
+twilio==8.13.0
+googletrans==4.0.0-rc1
+gTTS==2.3.1
+openai==0.27.8

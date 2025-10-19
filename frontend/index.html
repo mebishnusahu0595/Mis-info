@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Misinformation Detector — UI</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="brand">
+      <h1>Misinformation Detector</h1>
+      <p class="subtitle">The Fact Checker</p>
+    </header>
+
+  <main class="grid">
+      
+
+      <section class="card">
+        <h2>Collect RSS</h2>
+        <label>Feed URL</label>
+        <input id="rssUrl" placeholder="https://example.com/feed.xml" />
+        <button id="btnCollect">Collect</button>
+      </section>
+
+      <section class="card">
+        <h2>Verify URL / Text</h2>
+        <label>URL</label>
+        <input id="verifyUrl" placeholder="https://example.com/article" />
+        <label>Or paste text</label>
+        <textarea id="verifyText" placeholder="Paste article text here" rows="6"></textarea>
+        <label style="display:flex;align-items:center"><input type="checkbox" id="saveFlag" style="margin-right:8px"/> Save to DB</label>
+        <button id="btnVerifyRaw">Verify URL/Text</button>
+      </section>
+
+      <section class="card large" id="results">
+        <h2>Results</h2>
+        <pre id="output">No results yet.</pre>
+      </section>
+    </main>
+
+    <footer class="footer">Serve this folder (same origin as backend recommended) — see README in /frontend</footer>
+    <div class="hint">Tip: keep this static folder served from the same origin as the backend or set `base` in <code>frontend/app.js</code> to your API origin (e.g. http://localhost:8000).</div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

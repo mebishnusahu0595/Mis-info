@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MinformationAI</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Load a clean UI font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.80/build/spline-viewer.js"></script>
+  <script src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js" type="module"></script>
+</head>
+
+<body>
+  <!-- Fullscreen loader -->
+  <div id="page-loader" aria-hidden="false">
+    <div class="loader-inner">
+      <div class="spinner"></div>
+      <div class="loader-text">Loading MinformationAI...</div>
+    </div>
+  </div>
+  <!-- Background Effects -->
+  <img src="../Assests/gradient-img.png" alt="gradient" class="image-gradient" />
+
+  <div class="container">
+    <!-- Navbar -->
+    <header class="header">
+
+      <div class="menu">
+        <ul>
+          <a href="#Home">
+
+            <li class='link active' aria-label="Home">
+              <span class='link-icon'><ion-icon name="home-outline"></ion-icon></span>
+              <span class='link-title'>Home</span>
+            </li>
+          </a>
+          <a href="#How-it-works">
+            <li class='link' aria-label="How-it-works">
+              <span class='link-icon'><ion-icon name="help-circle-outline"></ion-icon></span>
+              <span class='link-title link-t'>How it Works</span>
+            </li>
+          </a>
+          <a href="#Contact">
+            <li class='link' aria-label="contact">
+              <span class='link-icon'><ion-icon name="mail-outline"></ion-icon></span>
+              <span class='link-title'>Contact</span>
+            </li>
+          </a>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-page" id="Home">
+      <div class="content">
+        <h1><span class="heding">Detect</span> Misinformation <br />with AI</h1>
+        <p class="description">
+          Whether it's breaking news or viral social posts, MinformationAI quickly collects, analyzes,
+          and verifies claims using trusted sources and AI-powered evidence retrieval so you can
+          separate fact from fiction with confidence.
+        </p>
+        <div class="button">
+          <div class="tag-box">
+            <a href="http://localhost:8000" class="tag" style="text-decoration:none;color:inherit;display:inline-flex;align-items:center;justify-content:center;">Try It</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="robot">
+        <spline-viewer class="robot-3d"
+          url="https://prod.spline.design/If4YZ90reJZoFI5x/scene.splinecode"></spline-viewer>
+      </div>
+    </main>
+  </div>
+
+
+  <!-- How it Works -->
+
+  <div class="how-it-works" id="How-it-works">
+    <div class="main-container">
+      <div class="how-header wave">
+        <h1 class="wave-text">
+          <span class="special-heading">How does</span> it Work ?
+        </h1>
+        <img src="../Assests/down-icon-white.png" alt="Scroll Down" class="down-icon">
+      </div>
+
+
+
+      <!-- timeline -->
+
+      <div class="timeline">
+
+        <div class="workcontainer left-container">
+          <div class="text-box">
+            <h2>Step 1 — Collect Sources</h2>
+            <img src="../Assests/1-img.png" alt="collection" srcset="" class="fa-solid">
+            <p>
+              Ingest content from RSS feeds, social platforms, and direct URLs. Extract article text,
+              metadata and timestamps to create a normalized source record for downstream analysis.
+            </p>
+            <div class="left-container-arrow"></div>
+          </div>
+        </div>
+        <div class="workcontainer right-container">
+          <div class="text-box">
+            <h2>Step 2 — Normalize & Preprocess</h2>
+            <img src="../Assests/2-img.jpg" alt="preprocess" class="fa-solid" srcset="">
+            <p>
+              Clean and normalize text (tokenization, language detection, translation if needed),
+              extract entities and URLs, and prepare consolidated content for retrieval and modeling.
+            </p>
+            <div class="right-container-arrow"></div>
+          </div>
+        </div>
+        <div class="workcontainer left-container">
+          <div class="text-box">
+            <h2>Step 3 — Retrieve Evidence</h2>
+            <img src="../Assests/3-img.jpg" class="fa-solid" alt="evidence" srcset="">
+            <p>
+              Search news archives, fact-check databases and trustworthy publishers for corroborating
+              reports and original sources. Rank sources by credibility and relevance.
+            </p>
+            <div class="left-container-arrow"></div>
+          </div>
+        </div>
+        <div class="workcontainer right-container">
+          <div class="text-box">
+            <h2>Step 4 — Model Analysis</h2>
+            <img src="../Assests/4-img.png" class="fa-solid" alt="analysis" srcset="">
+            <p>
+              Apply semantic similarity, natural language inference, source reliability scoring and
+              temporal checks to determine whether the claim is supported, refuted, or inconclusive.
+            </p>
+            <div class="right-container-arrow"></div>
+          </div>
+        </div>
+        <div class="workcontainer left-container">
+          <div class="text-box">
+            <h2>Step 5 — Human Review & Reporting</h2>
+            <img src="../Assests/5-img.jpg" class="fa-solid" alt="review" srcset="">
+            <p>
+              Summarize findings with evidence links, a confidence score, and a recommended verdict. Provide
+              an interface for human reviewers to accept, reject or append additional context.
+            </p>
+            <div class="left-container-arrow"></div>
+          </div>
+        </div>
+
+
+      </div>
+
+      <!-- timeline ends -->
+        <div class="workcontainer box">
+        <div class="text-box">
+          <h2>Deliverables</h2>
+          <p>Final output includes a verdict (Supported / Refuted / Inconclusive), evidence snippets,
+          source links and a human-readable explanation of the reasoning behind the decision.</p>
+          <div class="top-container-arrow"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="contact" id="Contact">
+    <div class="contact-container">
+      <form action="https://api.web3forms.com/submit" method="POST" class="contact-left">
+        <div class="contact-left-title">
+          <h2>Get in touch</h2>
+        </div>
+        <input type="hidden" name="access_key" value="3c98a27b-49f9-4730-bbca-50516aa4c01c">
+        <input type="text" name="name" placeholder="your name" class="contact-inputs" required>
+        <input type="email" name="email" placeholder="your Email" class="contact-inputs" required>
+        <textarea name="Message" placeholder="Your Message" class="contact-inputs" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+      <div class="contact-right">
+        <img src="../Assests/img-7.jpg" alt="">
+      </div>
+    </div>
+  </div>
+
+
+  <!-- 3D model -->
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.80/build/spline-viewer.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // Scroll reveal for timeline elements
+    document.addEventListener('DOMContentLoaded', function(){
+      const items = document.querySelectorAll('.workcontainer');
+      if(!items.length) return;
+      const obs = new IntersectionObserver((entries)=>{
+        entries.forEach(e=>{
+          if(e.isIntersecting) e.target.classList.add('show');
+          else e.target.classList.remove('show');
+        })
+      }, {threshold: 0.25});
+      items.forEach(i=>obs.observe(i));
+    })
+  </script>
+  <script>
+    // Loader behavior: hide on full load
+    const loader = document.getElementById('page-loader');
+    window.addEventListener('load', ()=>{
+      if(loader) loader.setAttribute('aria-hidden','true');
+    });
+
+    // Intercept Try It link to show loader briefly before navigation
+    document.addEventListener('click', (e)=>{
+      const a = e.target.closest && e.target.closest('a');
+      if(!a) return;
+      const href = a.getAttribute('href');
+      if(!href) return;
+      // show loader for external navigation to localhost:8000 (Try It)
+      if(href.includes('localhost:8000')){
+        e.preventDefault();
+        if(loader) loader.setAttribute('aria-hidden','false');
+        setTimeout(()=> window.location.href = href, 350);
+      }
+    });
+  </script>
+</body>
+
+</html>

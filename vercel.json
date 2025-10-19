@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "routes": [
+    { "src": "^/$", "dest": "/HackOMania-0.2/HackOMania/coding-files/Index.html" },
+    { "src": "^/chat$", "dest": "/frontend/index.html" },
+    { "src": "^/static/(.*)$", "dest": "/frontend/static/$1" },
+    { "src": "^/chat/(.*)$", "dest": "/frontend/$1" }
+  ]
+}
